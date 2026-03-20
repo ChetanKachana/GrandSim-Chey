@@ -34,6 +34,14 @@ python -m cpfc_simulation.main --days 7 --alt 350
 
 Results (figures + HDF5 data) are saved to `results/`.
 
+### External Simulation Demos
+Two legacy CubeSat simulations have been adapted into this project and can be run as standalone demos:
+```bash
+python -m cpfc_simulation.external_sims.run_external_sims --sim detumble
+python -m cpfc_simulation.external_sims.run_external_sims --sim diff-drag
+python -m cpfc_simulation.external_sims.run_external_sims --sim both
+```
+
 ## Package Structure
 
 ```
@@ -142,3 +150,4 @@ The `main.py` orchestrator runs five steps:
 ## License
 
 Research use. Contact Pranay Rishi Nalem for licensing.
+# GrandSim-Chey
